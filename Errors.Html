@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>JS Arrow Function & Error Handling</title>
+</head>
+
+<body>
+
+    <h1>🚨🤝JavaScript Error Handling and Arrow Function➡️🎉</h1>
+    <p> The function of error handling in JavaScript is to manage unexpected issues that occur during code execution without
+    stopping the entire program.</p>
+
+    <p id="result"></p>
+    <p id="error"></p>
+
+    <script>
+        product = (a, b) => a * b;
+
+        document.getElementById("result").innerHTML =
+            "Product of 2 and 8 is: " + product(2, 8);
+
+        try {
+            document.getElementById("error").innerHTML = x;
+        }
+        catch (err) {
+            document.getElementById("error").innerHTML = "Error: " + err.message;
+        }
+    </script>
+
+
+</body>
+
+</html>
